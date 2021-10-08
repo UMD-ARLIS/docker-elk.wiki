@@ -15,7 +15,7 @@ Welcome to the docker-elk wiki!
 `    docker-compose up -d`
 
 6. Wait for it to come up and test with the following:
-    localhost:9200 - make sure Elasticsearch is up
-    localhost:5601 - Kibana
+*     localhost:9200 - make sure Elasticsearch is up
+*     localhost:5601 - Kibana
 
 NOTE: Logstash is running on port 8700
