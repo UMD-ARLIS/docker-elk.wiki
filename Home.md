@@ -1,6 +1,6 @@
 Welcome to the docker-elk wiki!
 
-Instructions for installation on Alienware boxes - Docker Desktop
+## Instructions for installation on Alienware boxes - Docker Desktop
 
 Update to latest Windows Home 10
 Download Docker Desktop
@@ -11,10 +11,12 @@ but restart is probably required if performed alone.
 
 References URLs for the rest of the install:
 https://docs.microsoft.com/en-us/windows/wsl/install
-NOTE: I can't get the >wsl --install to actually work
-not sure why it's listed.
+_NOTE: I can't get the >wsl --install to actually work_
+_not sure why it's listed._
 
 https://docs.microsoft.com/en-us/windows/wsl/install-manual
+
+## Actual Steps Here:
 
 Step 1 - Enable the Windows Subsystem for Linux
     dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
