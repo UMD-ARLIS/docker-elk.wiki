@@ -20,20 +20,25 @@ https://docs.microsoft.com/en-us/windows/wsl/install-manual
 
 Step 1 - Enable the Windows Subsystem for Linux
     dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+
 Step 2 - Check requirements for running WSL 2
     essentially run the Windows 10 update 
+
 Step 3 - Enable Virtual Machine feature
     dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
     restart and update to WSL 2
+
 Step 4 - Download the Linux kernel update package
     run the MSI from here:
     https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
+
 Step 5 - Set WSL 2 as your default version
     wsl --set-default-version 2
+
 Step 6 - Install your Linux distribution of choice
-   Select the link for Ubuntu 18.04 LTS it will open the Microsoft Store
-   Install it - but wait to launch
-    https://www.microsoft.com/store/apps/9N9TNGVNDL3Q
+*  Select the link for Ubuntu 18.04 LTS it will open the Microsoft Store
+*  Install it - but wait to launch
+**  https://www.microsoft.com/store/apps/9N9TNGVNDL3Q
 
 Docker Desktop Installation
     Download from https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
