@@ -1,6 +1,6 @@
 Welcome to the docker-elk wiki!
 
-## Instructions for installation on Alienware boxes - Docker Desktop
+## Instructions for installation of Docker Desktop on Alienware boxes - Docker Desktop
 
 Update to latest Windows Home 10
 Download Docker Desktop
