@@ -5,7 +5,7 @@ Welcome to the docker-elk wiki!
 1. Install [Docker Desktop](https://github.com/UMD-ARLIS/docker-elk/wiki/Docker-Desktop-for-Windows-Home-10)
 
 2. Download docker-elk zip file from [security-tweaks](https://github.com/UMD-ARLIS/docker-elk/tree/security-tweaks) branch
-    https://github.com/UMD-ARLIS/docker-elk/archive/refs/heads/security-tweaks.zip
+    * https://github.com/UMD-ARLIS/docker-elk/archive/refs/heads/security-tweaks.zip
 
 3. Expand the zip file.
 
