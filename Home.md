@@ -38,13 +38,13 @@ Step 5 - Set WSL 2 as your default version
 Step 6 - Install your Linux distribution of choice
 *  Select the link for Ubuntu 18.04 LTS it will open the Microsoft Store
 *  Install it - but wait to launch
-**  https://www.microsoft.com/store/apps/9N9TNGVNDL3Q
+ *  https://www.microsoft.com/store/apps/9N9TNGVNDL3Q
 
 Docker Desktop Installation
-    Download from https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
-    For WSL2 (for Windows Home) ensure that WSL2 option is selected on configuration page
-    Launch the installer and sign out when indicated
-    Accept the license agreement
+*  Download from https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
+*  For WSL2 (for Windows Home) ensure that WSL2 option is selected on configuration page
+*  Launch the installer and sign out when indicated
+*  Accept the license agreement
 
 Set vm.max_map_count to an appropriate value
     From powershell admin
