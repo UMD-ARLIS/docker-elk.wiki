@@ -12,7 +12,7 @@ Welcome to the docker-elk wiki!
 4. Open a Powershell window and cd to the security-tweaks directory. Make sure that the docker-compose.yml is in that directory
 
 5. Run the package with
-    docker-compose up -d
+`    docker-compose up -d`
 
 6. Wait for it to come up and test with the following:
     localhost:9200 - make sure Elasticsearch is up
