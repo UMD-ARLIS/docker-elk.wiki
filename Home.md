@@ -47,10 +47,12 @@ https://docs.microsoft.com/en-us/windows/wsl/install-manual
 *  Accept the license agreement
 
 Set vm.max_map_count to an appropriate value
-    From powershell admin
-`    wsl -d docker-desktop
+   *  From powershell admin
+`
+    wsl -d docker-desktop
     echo -e "\nvm.max_map_count = 262144\n" >> /etc/sysctl.d/00-alpine.conf
-    exit`
-restart Docker Desktop
+    exit
+`
+* restart Docker Desktop
 
 
